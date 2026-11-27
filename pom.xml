@@ -10,7 +10,7 @@
 
   <groupId>org.gbif.taxon</groupId>
   <artifactId>taxon-ws</artifactId>
-  <version>1.2.5-SNAPSHOT</version>
+  <version>1.2.6-SNAPSHOT</version>
   <name>GBIF Taxon WS</name>
 
   <scm>
