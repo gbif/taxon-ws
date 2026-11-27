@@ -91,7 +91,7 @@
     <curator-framework.version>5.5.0-disable-connectstr-updates</curator-framework.version>
 
     <!-- GBIF -->
-    <clb.version>1.7.0</clb.version>
+    <clb.version>1.7.2</clb.version>
     <gbif-api.version>2.4.30</gbif-api.version>
     <gbif-common-ws.version>2.1.5</gbif-common-ws.version>
 
