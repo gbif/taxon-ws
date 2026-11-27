@@ -3,6 +3,7 @@ package org.gbif.taxon.api.search;
 import com.fasterxml.jackson.databind.annotation.JsonDeserialize;
 import life.catalogue.api.vocab.*;
 import org.gbif.api.model.common.search.SearchParameter;
+import org.gbif.api.model.common.search.SearchParameterFormat;
 import org.gbif.nameparser.api.NameType;
 import org.gbif.nameparser.api.NomCode;
 import org.gbif.nameparser.api.Rank;
@@ -42,6 +43,15 @@ public enum NameUsageSearchParameter implements SearchParameter {
 
   public Class<?> type() {
     return this.type;
+  }
+
+  /**
+   * No string format restriction is applied by the GBIF SearchTypeValidator,
+   * matching gbif-api's own checklistbank NameUsageSearchParameter.
+   */
+  @Override
+  public SearchParameterFormat format() {
+    return null;
   }
 
   public life.catalogue.api.search.NameUsageSearchParameter toClb() {
